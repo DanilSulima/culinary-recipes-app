@@ -77,10 +77,11 @@ http://ionicframework.com/docs/theming/ */
 }
 
 @media (prefers-color-scheme: dark) {
-  /*
-   * Dark Colors
-   * -------------------------------------------
-   */
+body.dark {
+  --ion-background-color: #121212;
+  --ion-text-color: #ffffff;
+}
+
 
   body {
     --ion-color-primary: #428cff;
